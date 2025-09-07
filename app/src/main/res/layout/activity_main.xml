@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Spinner
+        android:id="@+id/spinnerChemical"
+        android:layout_width="match_parent"
+        android:layout_height="49dp" />
+
+    <EditText
+        android:id="@+id/edtSolution"
+        android:layout_width="match_parent"
+        android:layout_height="67dp"
+        android:layout_marginTop="12dp"
+        android:hint="Số lít dung dịch"
+        android:inputType="numberDecimal" />
+
+    <EditText
+        android:id="@+id/edtTank"
+        android:layout_width="match_parent"
+        android:layout_height="62dp"
+        android:layout_marginTop="12dp"
+        android:hint="Dung tích bể chứa (lít)"
+        android:inputType="numberDecimal" />
+
+    <Button
+        android:id="@+id/btnCalculate"
+        android:text="Tính nồng độ C%"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"/>
+
+    <TextView
+        android:id="@+id/txtResult"
+        android:layout_width="match_parent"
+        android:layout_height="46dp"
+        android:layout_marginTop="20dp"
+        android:text="Kết quả sẽ hiển thị ở đây"
+        android:textSize="18sp" />
+</LinearLayout>
